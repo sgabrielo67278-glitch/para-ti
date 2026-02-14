@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Paola 💖</title>
+  <link rel="stylesheet" href="amor.css">
+</head>
+<body>
+
+  <div class="login" id="login">
+    <h2>🔐 Solo para Paola</h2>
+    <p>Ingresa nuestra fecha de aniversario ❤️</p>
+    <input type="password" id="password" placeholder="DD/MM/AAAA">
+    <button onclick="checkPassword()">Entrar 💘</button>
+    <p id="error" class="error"></p>
+  </div>
+
+  <div class="intro hidden" id="intro">
+    <h1>Paola 💘</h1>
+    <p>Esto es para ti...</p>
+    <button onclick="startLove()">Ver sorpresa ✨</button>
+  </div>
+
+  <div class="card hidden" id="card">
+    <h2>Mi amorcito mío 💖</h2>
+    <p id="typing"></p>
+    <button onclick="extraLove()">Más amor 💝</button>
+    <button onclick="restart()">Volver a ver 🔁</button>
+  </div>
+
+<audio id="bgMusic" loop>
+  <source src="audio/Ed Maverick - Ropa De Bazar (Audio) ft. BRATTY(MP3_160K).mp3" type="audio/mp3">
+</audio>
+
+<button class="music-btn" onclick="playMusic()">🎵 Activar música</button>
+
+  <script src="amor.js"></script>
+</body>
+</html>
+
